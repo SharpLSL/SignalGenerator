@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SignalGenerator.Android/SignalGenerator.Android.csproj" />
+  <Project Path="SignalGenerator.Browser/SignalGenerator.Browser.csproj" />
+  <Project Path="SignalGenerator.Desktop/SignalGenerator.Desktop.csproj" />
+  <Project Path="SignalGenerator.iOS/SignalGenerator.iOS.csproj" />
+  <Project Path="SignalGenerator/SignalGenerator.csproj" />
+</Solution>
